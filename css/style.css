@@ -1,0 +1,1210 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #ffffff;
+    --secondary-color: #000000;
+}
+
+/* main container*/
+.container {
+    width: 100%;
+    height: 62vh;
+    position: relative;
+}
+
+.container img {
+    width: 100%;
+    height: 100%;
+}
+
+/*navbar*/
+.navbar {
+    height: 10vh;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 5%;
+}
+
+.navbar img {
+    height: 100%;
+    width: 10%;
+}
+
+.navbar-list {
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+}
+
+.navbar-list li a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.bi-x {
+    display: none;
+}
+
+.bi-list {
+    display: none;
+}
+
+.search {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.search a {
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+.search button {
+    height: 5vh;
+    width: 8vw;
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+    border: none;
+    border-radius: 20px;
+}
+
+/*inside container*/
+.inside-container {
+    width: 90%;
+    height: 50vh;
+    position: absolute;
+    left: 5%;
+    top: 15%;
+    display: flex;
+}
+
+.text {
+    width: 40%;
+    aspect-ratio: 1/2.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 20px;
+}
+
+.text h1 {
+    width: 80%;
+}
+
+.text p {
+    width: 80%;
+}
+
+.text button {
+    width: 10vw;
+    height: 5vh;
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+    border-radius: 20px;
+    border: none;
+}
+
+.pictures {
+    width: 60%;
+    aspect-ratio: 1/1.7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card1 {
+    width: 45%;
+    height: 75%;
+    border-radius: 10px;
+
+}
+
+.next-cards {
+    width: 45%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card2 {
+    width: 100%;
+    height: 50%;
+    border-radius: 10px;
+}
+
+.card3 {
+    width: 100%;
+    height: 45%;
+    border-radius: 10px;
+}
+
+.card1 img,
+.card2 img,
+.card3 img {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/*card container below  image container*/
+.card-container {
+    width: 90%;
+    margin: 0 auto;
+    aspect-ratio: 3/1;
+}
+.Categories {
+    height: 5vh;
+    width: 15vw;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 5px;
+    display: none;
+}
+.card-container ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.card-container ul li:hover {
+    font-weight: bold;
+}
+
+.card-container ul button {
+    background-color: transparent;
+    color: var(--secondary-color);
+    height: 4vh;
+    border-radius: 10px;
+    width: 10vw;
+}
+
+.card-container ul button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transition: .4s all linear;
+}
+
+.cards-4 {
+    width: 100%;
+    margin-top: 20px;
+    aspect-ratio: 3/1;
+    display: flex;
+    justify-content: space-between;
+}
+.bi-x-circle{
+    display: none;
+}
+.card {
+    height: 90%;
+    width: 24%;
+}
+
+.card img {
+    height: 80%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/*next container of new stories*/
+.slide-image {
+    width: 90%;
+    aspect-ratio: 2.5/1;
+    margin: 0 auto;
+}
+
+.story-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.story-text button {
+    background-color: transparent;
+    color: var(--secondary-color);
+    border-radius: 10px;
+}
+
+.story-text button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transition: .4s all linear;
+}
+
+.cards-story {
+    width: 100%;
+    aspect-ratio: 2.5/1;
+    margin-top: 10px;
+    display: flex;
+}
+
+.main-story-card {
+    width: 50%;
+    height: 100%;
+}
+
+.main-story-card img {
+    width: 95%;
+    height: 60%;
+    border-radius: 10px;
+
+}
+
+.main-story-card p {
+    width: 95%;
+}
+
+.short-story-cards {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.short-story-cards figure {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    gap: 10px;
+}
+
+.short-story-cards figure img {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+
+}
+
+/*highlight container*/
+.highlight-container {
+    width: 90%;
+    aspect-ratio: 3/1;
+    margin: 0 auto;
+}
+
+.highlight-text {
+    display: flex;
+    width: 100%;
+    aspect-ratio: 3.5/1;
+}
+.pictures2{
+width: 60%;
+    aspect-ratio: 1/1.7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.text .buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.text .circle {
+    background-color: var(--secondary-color);
+    border-radius: 50px;
+    height: 30px;
+    width: 30px;
+}
+
+.next-cards2 {
+    width: 45%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card21 {
+    width: 100%;
+    height: 45%;
+    border-radius: 10px;
+}
+
+.card21 img {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card31 {
+    width: 100%;
+    height: 30%;
+    border-radius: 10px;
+}
+
+.card31 button {
+    width: 10vw;
+    height: 5vh;
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+    position: absolute;
+    right: 10%;
+}
+
+/*inspiration container*/
+.inspiration-container {
+    width: 90%;
+    height: 50vh;
+    margin: 0 auto;
+    position: relative;
+}
+
+.inspiration-container img {
+    width: 100%;
+    height: 100%;
+}
+
+.inspiration-text {
+    position: absolute;
+    top: 10%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.inspiration-text input {
+    margin-top: 20px;
+    height: 5vh;
+    width: 30vw;
+    border: none;
+    border-radius: 20px;
+    padding-left: 25px;
+}
+
+.inspiration-text button {
+    height: 5vh;
+    width: 5vw;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.inspiration-text p {
+    margin-top: 20px;
+}
+
+
+/*footer*/
+.footer {
+    aspect-ratio: 3.5 / 1;
+    width: 100%;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inside-footer {
+    height: 25vh;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.footer-card {
+    width: 18%;
+    height: 80%;
+}
+
+.footer-logo {
+    width: 100%;
+    height: 50%;
+}
+
+.footer-card h3 {
+    color: var(--secondary-color);
+    margin-left: 15px;
+}
+
+.footer-card ul {
+    list-style-type: none;
+    color: var(--whi);
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.footer-card ul li {
+    margin-top: 5px;
+}
+
+
+
+/*media query*/
+
+/*below 1070px*/
+@media (max-width:1100px) {
+
+.highlight-container {
+    width: 90%;
+    aspect-ratio: 2.5 / 1;
+}
+    .text h1,
+    p {
+        width: 90%;
+    }
+
+    .container {
+        width: 100%;
+        height: 85vh;
+    }
+
+    .inside-container {
+        width: 90%;
+        height: 65vh;
+        top: 20%;
+    }
+    .slide-image{
+            aspect-ratio: 1.5/1;
+
+    }
+    .cards-story {
+    width: 100%;
+    aspect-ratio: 1.5/1;
+    }
+}
+
+/*below 992px*/
+@media (max-width:990px) {
+    .container {
+        height: 140vh;
+    }
+
+    .inside-container {
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+        top: 15%;
+        height: 115vh;
+    }
+
+    .text {
+        width: 90%;
+        aspect-ratio: 3/1;
+    }
+
+    .pictures2 {
+        width: 90%;
+        height: 40vh;
+        justify-content: center;
+    }
+    
+
+    .text button {
+        width: 15vw;
+    }
+
+    .bi-list {
+        display: inline;
+        font-size: xx-large;
+        font-weight: bold;
+    }
+
+    .bi-x {
+        display: inline;
+        color: var(--primary-color);
+        font-size: xx-large;
+        margin-left: 60%;
+    }
+
+    .search button {
+        height: 5vh;
+        width: 15vw;
+    }
+
+    .navbar-list {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: 0;
+        background-color: var(--secondary-color);
+        z-index: 1;
+    width: 100px;
+        height: 60vh;
+        transform: translateX(100%);
+        border-radius: 10px;
+        border: 1px solid var(--primary-color);
+    }
+
+    .navbar-list li a {
+        margin-left: 15px;
+        color: var(--primary-color);
+
+    }
+.card-container {
+    width: 90%;
+    margin: 0 auto;
+}
+    .cards-4 {
+        flex-wrap: wrap;
+        aspect-ratio: 2/1;
+    }
+    .card{
+        width: 32%;
+        margin-top: 20px;
+    }
+    .cards-story{
+        flex-direction: column;
+    }
+    .main-story-card{
+        width: 100%;
+        height: 110vh;
+    }
+    .main-story-card img{
+        width: 100%;
+    }
+    .short-story-cards{
+        width: 100%;
+        height: 95vh;
+    }
+    .highlight-text{
+        flex-direction: column;
+        height: 100vh;
+    }
+    .pictures {
+        width: 100%;
+        height: 60vh;
+    }
+    .inside-footer {
+    width: 90%;
+        flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+    .footer{
+        aspect-ratio: 3 / 1;
+align-items: flex-start;
+margin-top: 20px;
+    }
+    .footer-card {
+    width: 31%;
+    }
+    .inspiration-text {
+        width: 80vw;
+    }
+    .inspiration-text button {
+    height: 5vh;
+    width: 10vw;
+    }
+    .text p {
+font-size: 20px;
+}
+    .text h1, p {
+        width: 90%;
+        font-size: 20px;
+    }
+      
+
+}
+
+/*below 720px*/
+@media (max-width:820px) {
+    .text {
+        aspect-ratio: 3/1;
+            margin-top: 20px;
+
+    }
+
+    .pictures {
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+    }
+ .main-story-card{
+        width: 100%;
+        height: 120vh;
+    }
+    .card1 {
+        height: 35%;
+        width: 100%;
+        margin-top: 20px;
+
+    }
+.pictures2{
+     height: 130vh;
+        display: flex;
+        flex-direction: column;
+}
+    .next-cards {
+        height: 40%;
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .card2,
+    .card3 {
+        height: 80%;
+    }
+
+    .container {
+        width: 100%;
+        height: 155vh;
+    }
+
+    .inside-container {
+        height: 125vh;
+        row-gap: 25px;
+    }
+
+    .text p {
+        width: 100%;
+    }
+
+    .text h1 {
+        width: 100%;
+        font-size: 24px;
+    }
+
+    .text button {
+        height: 4vh;
+        width: 25vw;
+    }
+    .card-container {
+    width: 90%;
+    margin: 0 auto;
+    aspect-ratio: 1/1;
+}
+    .cards-4 {
+        flex-wrap: wrap;
+        aspect-ratio: 1.5/1;
+    }
+    .card{
+        width: 48%;
+        margin-top: 20px;
+    }
+    .Categories {
+        display: block;
+        left: 10%;
+        background-color: var(--secondary-color);
+        color: var(--primary-color);
+        margin-top: 20px;
+        width: 35vw;
+    }
+
+
+.card-container ul{
+    flex-direction: column;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    width: 150px;
+  height: 70%;
+  position: fixed;
+  z-index: 1;
+  top: 10%;
+  left: 0;
+  transform: translateX(-100%);
+  padding-left: 20px;
+  border: 1px solid var(--primary-color);
+  border-radius: 10px;
+}
+
+.bi-x-circle {
+  top: 10px;
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: var(--primary-color);
+  display: block;
+  font-size: xx-large;
+  right: 15px;
+}
+.highlight-container {
+    width: 90%;
+    aspect-ratio: 1/ 1;
+    row-gap: 20px;
+
+}
+.next-cards2 {
+    width: 100%;
+}
+.card21 {
+    width: 70%;
+    height: 35%;
+}
+.card31 button {
+    width: 20vw;
+}
+.card31{
+margin-top: 25px;
+}
+ .inspiration-text button {
+    height: 5vh;
+    width: 10vw;
+ }
+        .short-story-cards {
+        width: 100%;
+        height: 120vh;
+    }
+          .highlight-text {
+        flex-direction: column;
+        height: 170vh;
+    }
+}
+
+/*below 700px*/
+@media (max-width:780px){
+    .short-story-cards figure {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+        .short-story-cards figure figcaption h4{
+            font-size: 22px;
+        }
+    .main-story-card {
+        width: 100%;
+        height: 75vh;
+    }
+        .main-story-card figcaption h3 {
+font-size: 22px;
+    }
+       .main-story-card figcaption p {
+font-size: 18px;
+    }
+    .footer-card {
+        width: 29%;
+        height: 40%;
+    }
+        .footer {
+        aspect-ratio: 2 / 1;
+    }
+    .container {
+        width: 100%;
+        height: 155vh;
+    }
+
+    .inside-container {
+        height: 125vh;
+        row-gap: 25px;
+    }
+    .inside-footer {
+    height: 60vh;
+    }
+    .short-story-cards {
+        width: 100%;
+        height: 170vh;
+    }
+    .short-story-cards figure img {
+    width: 75%;
+    height: 75%;
+    }
+    
+       
+}
+/*below 560px*/
+@media (max-width:600px) {
+    .navbar-list{
+        height: 70vh;
+    }
+    .card-container ul{
+        height: 90vh;
+    }
+    .text p {
+        font-size: 12px;
+    }
+
+    .container {
+        height: 125vh;
+    }
+
+    .inside-container {
+        height: 105vh;
+        justify-content: center;
+
+    }
+
+    .text button {
+        font-size: 10px;
+    }
+
+    .navbar-list li a {
+        font-size: 12px;
+    }
+
+    
+    .pictures {
+        height: 80vh;
+    }
+        .next-cards2 {
+        flex-direction: column;
+        height: 50%;
+        }
+        .card1 {
+        height: 40%;
+        }
+            .inside-footer {
+        height: 65vh;
+    }
+
+    .main-story-card img {
+    width: 95%;
+    height: 50%;
+    }
+        .short-story-cards figure img {
+        width: 75%;
+        height: 60%;
+    }
+            .card21 {
+        width: 80%;
+        height: 50%;
+    }
+    .search button {
+        height: 5vh;
+        width: 25vw;
+    }
+      .cards-story {
+        width: 100%;
+        aspect-ratio: 1/ 1.5;
+    }
+    .story-text {
+    margin-top: 40px;
+    }
+    .main-story-card {
+    height: 65%;
+    }
+        .highlight-text {
+        flex-direction: column;
+        height: 160vh;
+    }
+        .cards-story {
+        width: 100%;
+        aspect-ratio: 1 / 1.5;
+    }
+
+}
+
+@media (max-width:450px) {
+    .container {
+        height: 125vh;
+    }
+    .inside-footer {
+        height: 100vh;
+    }
+    .inspiration-text button {
+        height: 5vh;
+        width: 16vw;
+    }
+        .card31 button {
+        width: 30vw;
+    }
+    .story-text h1{
+        font-size: 22px;
+    }
+    .inside-container {
+        height: 100vh;
+        justify-content: center;
+        gap: 10px;
+    }
+       .card-container {
+    width: 90%;
+    margin: 0 auto;
+    aspect-ratio: 1/1;
+}
+    .cards-4 {
+        flex-wrap: wrap;
+        aspect-ratio: 1/1;
+    }
+    .card{
+        width: 98%;
+        margin-top: 20px;
+    }
+    .main-story-card {
+        height: 65%;
+    }
+        .cards-story {
+        width: 100%;
+        aspect-ratio: 1 / 2;
+        }
+            .highlight-container {
+        width: 90%;
+        aspect-ratio: 1 /1.5;
+    }
+     .highlight-text {
+        height: 135vh;
+    }
+    .cards-story {
+        width: 100%;
+        aspect-ratio: 1 / 2.5;
+    }
+        .footer {
+        aspect-ratio: 1 / 1.5;
+        align-items: flex-start;
+        margin-top: 20px;
+    }
+    .footer-card {
+        width: 42%;
+        height: 38%;
+    }
+        .text h1, p {
+        width: 90%;
+        font-size: 16px;
+    }
+    .card31 {
+    width: 100%;
+    height: 50%;
+    margin-top: 0;
+    }
+    .inspiration-text h1{
+        font-size: 22px;
+    }
+}
+
+/*below 320px*/
+@media (max-width:320px) {
+    .text h1 {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .text button {
+        height: 4vh;
+        width: 30vw;
+    }
+
+    .container {
+        height: 130vh;
+    }
+
+    .inside-container {
+        height: 110vh;
+    }
+
+    .card1 {
+        height: 50%;
+    }
+
+    .card2,
+    .card3 {
+        height: 100%;
+    }
+        .next-cards {
+        height: 25%;
+        flex-direction: row;
+        width: 100%;
+    }
+    .story-text h1{
+        font-size: 18px;
+    }
+    .short-story-cards figure figcaption h4 {
+        font-size: 16px;
+    }
+        .text h1, p {
+        width: 90%;
+        font-size: 16px;
+    }
+        .footer {
+        aspect-ratio: 1 / 2;
+        align-items: flex-start;
+        margin-top: 20px;
+    }
+    .inside-footer {
+        height: 120vh;
+    }
+    .footer-card {
+        width: 43%;
+        height: 35vh;
+    }
+    .main-story-card figcaption p {
+        font-size: 14px;
+    }
+        .text h1, p {
+        width: 90%;
+        font-size: 14px;
+    }
+    .highlight-text {
+        height: 130vh;
+    }
+    
+}
+
+@media (max-width:200px) {
+    .navbar {
+        height: 17vh;
+        width: 100%;
+    }
+
+    .search {
+        flex-direction: column;
+    }
+
+    .navbar img {
+        height: 90%;
+        width: 30%;
+    }
+
+    .navbar-list {
+        width: 60vw;
+    }
+
+    .search button {
+        height: 5vh;
+        width: 40vw;
+    }
+
+    .text button {
+        height: 4vh;
+        width: 55vw;
+    }
+
+    .card2,
+    .card3 {
+        height: 100%;
+        width: 48%;
+    }
+
+    .next-cards {
+        gap: 5px;
+    }
+
+    .search a i {
+        display: none;
+    }
+}
+/*above 1600px*/
+@media (min-width:1600px) {
+.card-container ul{
+    font-size: 24px;
+}
+.card-container button{
+    font-size: 20px;
+}
+    .main-story-card figcaption p ,h3{
+        font-size: 24px;
+    }
+    .short-story-cards figcaption p,h4{
+      font-size: 22px;
+    }
+    .footer-card h3{
+        font-size: 30px;
+    }
+    .footer-card ul{
+        font-size: 28px;
+    }
+    .card31 p{
+        font-size: 24px;
+    }
+    .text h1 {
+        width: 80%;
+        font-size: 45px;
+    }
+
+    .text p {
+        font-size: 28px;
+    }
+
+    .text button {
+        width: 15vw;
+        height: 8vh;
+        font-size: 24px;
+    }
+
+    .navbar-list li a {
+        font-size: 24px;
+    }
+
+    .search a {
+        font-size: 24px;
+    }
+
+    .search button {
+        font-size: 24px;
+    }
+
+    .navbar img {
+        height: 100%;
+        width: 15%;
+    }
+}
+/*above 2000px*/
+@media (min-width:2000px) {
+.card-container ul{
+    font-size: 28px;
+}
+.card-container button{
+    font-size: 24px;
+}
+    .main-story-card figcaption p ,h3{
+        font-size: 28px;
+    }
+    .short-story-cards figcaption p,h4{
+      font-size: 28px;
+    }
+    .footer-card h3{
+        font-size: 34px;
+    }
+    .footer-card ul{
+        font-size: 32px;
+    }
+    .card31 p{
+        font-size: 32px;
+    }
+
+
+    .container {
+        width: 100%;
+        height: 80vh;
+    }
+
+    .inside-container {
+        width: 90%;
+        height: 60vh;
+        top: 20%;
+    }
+
+    .text h1 {
+        width: 80%;
+        font-size: 55px;
+    }
+
+    .text p {
+        font-size: 34px;
+    }
+
+    .text button {
+        width: 15vw;
+        height: 8vh;
+        font-size: 28px;
+    }
+
+    .navbar-list li a {
+        font-size: 40px;
+    }
+
+    .search a {
+        font-size: 28px;
+    }
+
+    .search button {
+        font-size: 28px;
+    }
+
+    .navbar img {
+        height: 100%;
+        width: 15%;
+    }
+}
+
